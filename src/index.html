@@ -1,0 +1,591 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <!-- <link href="./output.css" rel="stylesheet"> -->
+	 <link rel="stylesheet" href="/src/style.css">
+	<link rel="icon" href="/logo.png">
+	<link rel="icon" href="/images/car-rantal-logo.png">
+	<title>tailwindcss Project</title>
+</head>
+<body >
+	<!-- <div class="mx-auto w-full max-w-sm rounded-md border border-blue-300 p-4">
+		<div class="flex animate-pulse space-x-4">
+			<div class="size-10 rounded-full bg-gray-200"></div>
+			<div class="flex-1 space-y-6 py-1">
+				<div class="h-2 rounded bg-gray-200"></div>
+				<div class="space-y-3">
+					<div class="grid grid-cols-3 gap-4">
+						<div class="col-span-2 h-2 rounded bg-gray-200"></div>
+						<div class="col-span-1 h-2 rounded bg-gray-200"></div>
+					</div>
+					<div class="h-2 rounded bg-gray-200"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<br>
+
+	<div class="p-4 flex  item-center">2. Color Selector</div>
+
+	<div class="flex space-x-4 cursor-pointer">
+		<div class="w-10 h-10 bg-transparent border border-gray-500"></div>
+		<div class="w-10 h-10 bg-red-500" ></div>
+		<div class="w-10 h-10 bg-green-500"></div>
+		<div class="w-10 h-10 bg-blue-500"></div>
+		<div class="w-10 h-10 bg-yellow-500"></div>
+		<div class="w-10 h-10 bg-indigo-500"></div>
+		<div class="w-10 h-10 bg-purple-500"></div>
+		<div class="w-10 h-10 bg-pink-500"></div>
+		<div class="w-10 h-10 bg-gray-500"></div>
+		<div class="w-10 h-10 bg-black"></div>
+		<div class="w-10 h-10 bg-white"></div>
+	</div>
+	<br>
+	<hr>
+	<br>
+	<br>
+	
+
+	<h3>3. Accent color</h3>
+
+
+ <div class="flex space-x-4 size-10">
+
+	 <input type="checkbox" class="form-checkbox accent-teal-200" checked>
+	 <input type="checkbox" class="form-checkbox accent-indigo-200" checked>
+	 <input type="checkbox" class="form-checkbox accent-teal-200" checked>
+ </div>
+
+ <br>
+ <hr>
+ <br>
+ <br>
+ 
+
+
+<h2 class="bg-teal-200 p-4 text-gray-700 mb-3"> 4. Paddingn gulid lines</h2>
+
+<div class="p-4 bg-indigo-100">Paddingn </div>
+<div class="px-4 bg-indigo-200">Paddingn x axies</div>
+<div class="py-4 bg-indigo-300">Paddingn y axies </div>
+<div class="pt-4 bg-indigo-400">Paddingn top</div>
+<div class="pr-4 bg-indigo-500">Paddingn right</div>
+<div class="pl-4 bg-indigo-600">Paddingn left</div>
+<div class="pb-4 bg-indigo-700">Paddingn bottom</div>
+
+<br>
+<hr>
+<br>
+<br>
+
+
+<h3>Space Between X</h3>
+<div class="flex space-x-4">
+	<div class="p-3 bg-teal-100">01</div>
+	<div class="p-3 bg-teal-200">02</div>
+	<div class="p-3 bg-teal-300">03</div>
+</div>
+
+<h3>space Between y axies</h3>
+<div class=" flex flex-col size-10 space-y-3 mb-50">
+	<div class="p-3 bg-teal-100">01</div>
+	<div class="p-3 bg-teal-200">02</div>
+	<div class="p-3 bg-teal-300">03</div>
+</div>
+
+<h3>font sizze</h3>
+<div class="container bg-red-100 p-7 mb-10">
+	<div class="text-xs">Tailwind is Awesome</div>
+	<div class="text-sm">Tailwind is Awesome</div>
+	<div class="text-base">Tailwind is Awesome</div>
+	<div class="text-lg">Tailwind is Awesome</div>
+	<div class="text-xl">Tailwind is Awesome</div>
+	<div class="text-2xl">Tailwind is Awesome</div>
+</div>
+
+
+<h1>2.Font family</h1>
+<div class="container bg-indigo-400px p-10 mb-10">
+	<div class="font-sans">Tailwind is Awesome</div>
+	<div class="font-serif">Tailwind is Awesome</div>
+	<div class="font-mono">Tailwind is Awesome</div>
+</div>
+
+<h2>3. font weight</h2>
+<div class="container bg-teal-100px p-10 mb-10">
+	<div class="font-light">Tailwind is Awesome</div>
+	<div class="font-normal">Tailwind is Awesome</div>
+	<div class="font-medium">Tailwind is Awesome</div>
+	<div class="font-semibold">Tailwind is Awesome</div>
+	<div class="font-bold">Tailwind is Awesome</div>
+</div>
+
+<div class="flex items-center justify-center h-14">
+	<button type="button" class="text-white px-4 sm:px-8 py-2 sm:py-3 bg-sky-700 hover:animate-spin rounded-br-2xl">Suhmit</button>
+</div>
+
+
+<div class="size-10 bg-teal-200 rounded-full animate-spin">
+	<div class="size-5 rounded-full bg-zinc-900 mt-2 animate-bounce"></div>
+</div>
+
+
+<div class="mx-auto flrx-col max-w-sm text-center shadow-gray-900 gap-4 rounded-lx bg-pink-300 p-4 shadow-lg outline-amber-950 dark:bg-slate-800 dark:shadow-none dark:text-amber-50 dark:-outline-offset-1 dark:outline-white-10">
+			<div class="text-xl font-medium text-black dark:text-white">ChitChat</div>
+			<p class="text-gray-500 dark:text-gray-400">oou have a new message</p>
+</div>
+
+
+
+<div>
+  <div class="flex items-center space-x-2 text-base">
+    <h4 class="font-semibold text-slate-900">Contributors</h4>
+    <span class="bg-slate-100 px-2 py-1 text-xs font-semibold text-slate-700 ...">204</span>
+  </div>
+  <div class="mt-3 flex -space-x-10 overflow-hidden ">
+    <img class="inline-block h-12 w-12 rounded-full ring-2 animate-bounce ring-white" src="https://images.unsplash.com/photo-1491528323818-fdd1faba62cc?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="" />
+    <img class="inline-block h-12 w-12 rounded-full ring-2 animate-bounce ring-white" src="https://images.unsplash.com/photo-1550525811-e5869dd03032?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="" />
+    <img class="inline-block h-12 w-12 rounded-full ring-2 animate-bounce ring-white" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2.25&w=256&h=256&q=80" alt="" />
+    <img class="inline-block h-12 w-12 rounded-full ring-2 animate-bounce ring-white" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="" />
+    <img class="inline-block h-12 w-12 rounded-full ring-2 animate-bounce ring-white" src="https://images.unsplash.com/photo-1517365830460-955ce3ccd263?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="" />
+  </div>
+  <div class="mt-3 text-sm font-medium">
+    <a href="#" class="text-blue-500">+ 198 others</a>
+  </div>
+</div>
+
+
+<div class="bg-teal-300 p-5">
+	<div class="bg-pink-300 p-2 mb-1.5 w-1/2">1/2</div>
+	<div class="bg-pink-300 p-2 mb-1.5 w-2/3">1/2</div>
+	<div class="bg-pink-300 p-2 mb-1.5 w-3/4">1/2</div>
+	<div class="bg-pink-300 p-2 mb-1.5 w-11/12">1/2</div>
+	<div class="bg-pink-300 p-2 mb-1.5 w-full">1/2</div>
+	<div class="bg-pink-300 p-2 mb-1.5 w-fit">1/2</div>
+	<div class="bg-pink-300 p-2 mb-1.5 w-4/5">1/2</div>
+	<div class="bg-pink-300 p-2 mb-1.5 w-1/2">1/2</div>
+</div>
+
+<div class="bg-yellow-100 p-10 my-10 max-w-lg">
+	Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis quasi consequuntur ratione quo impedit ipsum deleniti molestias delectus ea, velit accusamus sint incidunt officia minima, nulla similique pariatur, eaque voluptas!
+	Maxime cupiditate assumenda pariatur fuga, harum asperiores magnam facilis, molestias numquam facere eius et omnis hic porro! Soluta expedita hic nesciunt fuga veritatis nam iure a laboriosam error, 
+</div>
+
+
+<div class="flex flex-wrap h-30 bg-teal-200 items-center justify-center  mb-4">
+	<div class="w-[400px] mt-10 ml-4 p-3 bg-linear-65 from-purple-500 to-pink-500  shadow-md shadow-pink-500/40 text-lg text-teal-900 text-center capitalize hover: bg-blend-hard-light hover:bg-fuchsia-400 hover:text-amber-50 transition-all ease-in-out rotate-3 mb-32 rounded-2xl pon">shadow</div>
+</div>
+
+
+<div class=" max-w-100% h-100% bg-gradient-to-r from-cyan-500 to-cyan-900 m-auto rounded-2xl p-4">
+  <p class="font-sans text-indigo-200 font-w-10 flex items-center justify-center p-4 capitalize">
+		my name is joseph 🥰
+	</p>
+</div>
+
+
+<div class="border-1 rounded-md w-2/3 h-100% m-auto my-15 px-40 py-30 flex items-center justify-center shadow-2xl bg-gradient-to-r  from-cyan-500 to-cyan-800">
+	<div class="flex flex-col gap-8 md:flex-row bg-amber-100 p-4 rounded-2xl  shadow-2xl shadow-amber-50/70">
+		<div class=" size-30 rounded-full bg-conic from-blue-600 to-sky-50%"></div>
+		<div class="size-30 rounded-full bg-conic-180 from-indigo-600 via-indigo-50 to-indigo-600"></div>
+		<div class="size-30 rounded-full bg-conic/decreasing from-violet-700 via-lime-300 to-violet-700"></div>
+	</div>
+</div>
+
+<div class="border-2 border-green-100 m-10">
+	<div class="w-96 m-3 p-5 border text-center ">Border All Around</div>
+	<div class="w-96 m-3 p-5 border-4 text-center">Border with</div>
+	<div class="w-96 m-3 p-5 border-4 border-red-500 text-center">Colored Border</div>
+	<div class="w-96 m-3 p-5 border-x-4 border-red-500 text-center">Border applided to V avies</div>
+	<div class="w-96 m-3 p-5 border-y-4 border-red-500 text-center">Border applided to y avies</div>
+	<div class="w-96 m-3 p-5 border-r-4 border-teal-500 text-center">Border applided to right </div>
+	<div class="w-96 m-3 p-5 border-l-4 border-teal-500 text-center">Border applided to left</div>
+	<div class="w-96 m-3 p-5 border-t-4 border-teal-500 text-center">Border applided to top</div>
+	<div class="w-96 m-3 p-5 border-b-4 border-teal-500 text-center">Border applided to bottom</div>
+</div>
+
+
+<div class="container w-100 h-100% p-4 m-10 bg-gradient-to-r from-cyan-700 to-teal-400  text-white rounded-2xl font-serif">
+	<nav class=" p-4">
+		<ul class="flex items-center justify-center">
+			<li class="decoration-none p-3 bg-gradient-to-br from-cyan-500 to-teal-500 rounded-md hover:bg-gradient-to-tl hover:from-cyan-500 hover:to-teal-500 transition-all ease-in-out">
+				<a href="/" class=" border-b-1 border-red-200">Home</a>
+			</li>
+			<li class="decoration-none p-3">
+				<a href="/" class="border-b-1 border-red-200" >about</a>
+			</li>
+			<li class="decoration-none p-1">
+				<a href="/" class="border-b-1">contact</a>
+			</li>
+		</ul>
+	</nav>
+</div>
+
+<div class="border border-amber-200 m-10 flex p-10 items-center justify-between bg-blue-200">
+	<img src="/logo.png" class="w-[200px] h-[200px] contrast-50" alt="images">
+	<img src="/logo.png" class="w-[200px] h-[200px] contrast-100" alt="images">
+	<img src="/logo.png" class="w-[200px] h-[200px] contrast-150" alt="images">
+	<img src="/logo.png" class="w-[200px] h-[200px] contrast-200" alt="images">
+</div> -->
+<!-- <div class="border border-amber-200 bg-blue-200">
+	<div class="m-auto flex item-center justify-between p-4 flex-wrap gap-4">
+	<img src="/logo.png" class="w-[200px] h-[200px] saturate-50 " alt="images">
+	<img src="/logo.png" class="w-[200px] h-[200px] saturate-100" alt="images">
+	<img src="/logo.png" class="w-[200px] h-[200px] saturate-150" alt="images">
+	<img src="/logo.png" class="w-[200px] h-[200px] saturate-200" alt="images">
+	</div>
+</div>
+
+<div class="bg-teal-300 w-100 h-100  border-2 rotate-6 m-10 rounded-2xl flex items-center border-l-purple-500 border-r-blue-500 border-b-emerald-500 border-t-orange-500 justify-center mb-10" >
+	<div id="animate" class="size-10 rounded-full bg-gradient-to-tr from-cyan-500/70 to-pink-500/70 flex items-center justify-center text-neutral-50 animate-bounce transform pointer ">9</div>
+	</div>
+</div>
+
+<div class="w-100 h-100 mx-auto mt-10 flex item-center justify-center bg-black p-4 rounded-2xl">
+	<div class="bg-blue-200 mt-35 size-25 flex items-center justify-center rounded-2xl p-4">
+     <h1 class="text-fuchsia-600 font-extrabold font-serif tracking-widest ">Joseph</h1>
+	</div>
+</div>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>  -->
+
+
+<!-- <div class="Container w-full h-screen bg-gradient-to-tr from-red-500 to-pink-500 dark:bg-black text-white sticky">
+	<div class="bg-gradient-to-br from-cyan-800 to-teal-800 p-5 md:px-7 flex item-center justify-between">
+		<div id="logo" class="font-sans font-bold text-2xl md:text-3xl flex items-center justify-center">
+			Tailwind Css
+		</div>
+		<nav class=" py-4 hidden sm:block">
+			<ul class=" w-full h-100% grid bg-black text-white py-4 absolute left-0 top-20 z-50 border-b-2 border-pink-500 sm:flex items-center justify-center gap-10 font-sans text-sm font-semibold sm:relative sm:bg-transparent sm:-top-0 sm:h-0 sm:border-0">
+				<li class="list-item hover:border-l-2 hover:border-pink-500 sm:border-0">
+					<a class="w-100% p-4 sm:p-0 sm:underline sm:decoration-pink-600 sm:underline-offset-5 sm:decoration-2 hover:text-[aliceblue]" href="#">Home</a>
+				</li>
+				<li class="list-item hover:border-l-2 hover:border-pink-500 sm:border-0">
+					<a class="w-100% p-4 sm:p-0  sm:underline sm:decoration-pink-600 sm:underline-offset-5 sm:decoration-2 hover:text-[aliceblue]" href="#">About</a>
+				</li>
+				<li class="list-item hover:border-l-2 hover:border-pink-500 sm:border-0">
+					<a class="w-100% p-4  sm:p-0  sm:underline sm:decoration-pink-600 sm:underline-offset-5 sm:decoration-2 hover:text-[aliceblue]" href="#">Service</a>
+				</li>
+				<li class="list-item hover:border-l-2 hover:border-pink-500 sm:border-0">
+					<a class="w-100% p-4 sm:p-0 sm:underline sm:decoration-pink-600 sm:underline-offset-5 sm:decoration-2 hover:text-[aliceblue]"  href="#">Contact</a>
+				</li>
+			</ul>
+		</nav>
+		<div class="flex items-center justify-center invisible sm:visible">
+			<button class="hover:border-2 py-2 px-4 bg-black rounded-lg">Sign up</button>
+		</div>
+		<div class="flex flex-col items-center justify-center mt-2 cursor-pointer sm:hidden" onclick="myFunction(this)" >
+				<div class="bar1 bg-white w-8 h-1 mb-2 "></div>
+				<div class="bar2 bg-white w-8 h-1 mb-2"></div>
+				<div class="bar3 bg-white w-8 h-1 mb-2"></div>
+		</div>
+	</div>
+	<div class="Container w-100%% h-120  p-4 bg-black flex items-center justify-center">
+		<div class="w-100%  p-4 flex items-center justify-center m-auto">
+			<div class=" p-4 ">
+				<h3 class="border-l-4 border-pink-500 text-sm p-2 font-extralight font-mono">By the makers of Tailwind CSS</h3>
+				<h1 class="text-4xl font-bold font-sans md:text-5xl md:w-150">Rapidly build modern websites without ever leaving your HTML.</h1>
+				<div class="flex item-center jusity-center gap-10 pt-2">
+					<div class="flex item-center jusity-center p-3">
+						<img src="/react-icons.svg" class="size-10 rotate-12" alt="react logo">
+						<p class="p-3 font-bold"> React</p>
+					</div>
+					<div class="flex item-center jusity-center p-3 ">
+						<img src="/next-dot-js-icon-.png" class="size-10 bg-pink-700 rounded-full border-1 border-pink-600" alt="">
+						<p class="p-3 font-bold"> Next.js</p>
+					</div>
+				</div>
+				<h3 class="sm:w-120 text-sm text-gray-400 font-light font-sans tracking-widest">Visually-stunning, easy to customize site templates built with React and Next.js. The perfect starting point for your next project and the ultimate resource for learning how experts build real websites with Tailwind CSS.</h3>
+			</div>
+			<div class="hidden md:block">
+				<img src="/christopher-gower-m_HRfLhgABo-unsplash.jpg" class="w-100 ring-2 ring-blue-200 rounded-2xl " alt="">
+			</div>
+		</div>
+	</div>
+</div> -->
+
+
+<div class="car-rentel_container">
+	<section class="car-rental_section">
+		<div class="car-rental_header bg-orange-100/30  backdrop-blur-sm">
+			<div class="car-rental_logo">
+				<img src="/images/rental-car-logo-template-design-vector.png" alt="car-rent-logo" class="size-30">
+			</div>
+			<nav class="car-rental_nav visible">
+				<ul class="car-rental_navbar">
+					<li class="car-rental_navbar_list hidden md:block">
+						<a href="#" class="car-rantal_navbar_list_item">Home</a>
+					</li>
+					<li class="car-rental_navbar_list hidden md:block">
+						<a href="#about_page" class="car-rantal_navbar_list_item">About</a>
+					</li>
+					<li class="car-rental_navbar_list hidden md:block">
+						<a href="#Vehicles-Modols_page" class="car-rantal_navbar_list_item">Vehicles Modols</a>
+					</li>
+					<li class="car-rental_navbar_list hidden lg:block">
+						<a href="#tastimonials_page" class="car-rantal_navbar_list_item">Tastimonials</a>
+					</li>
+					<li class="car-rental_navbar_list hidden lg:block">
+						<a href="#our-team_page" class="car-rantal_navbar_list_item">Our Team</a>
+					</li>
+					<li class="car-rental_navbar_list hidden xl:block">
+						<a href="/Ho,me" class="car-rantal_navbar_list_item">Contact</a>
+					</li>
+					<div class="car-rental_btn_navbar hidden">
+						<button class="car-rental_sign-in_navbbar">
+							Sign In
+						</button>
+						<button class="car-rental_sign-up_navbar">
+							Register
+						</button>
+					</div>
+				</ul>
+			</nav>
+			<div class="car-rental_btn hidden sm:block">
+				<button class="car-rental_sign-in">
+					Sign In
+				</button>
+				<button class="car-rental_sign-up">
+					Register
+				</button>
+			</div>
+			<div class="car-rental_menu_icons">
+				<img onclick="menu()" src="/images/menu.png" class="car-rental_menu-icon size-5 " alt="car-rental_menu-icon">
+				<img onclick="times()" src="/images/times.png" class="car-rantal_times-icon size-8 hidden" alt="car-rantal_times-icon">
+			</div>
+		</div>
+		<section class="car-rantal_main-container">
+			<article class="car-rental_main-content">
+				<aside class="car-rental_main-content_text">
+					<p class="car-rantal_main-content_text">Plan your trip now</p>
+					<h1 class="car-rental_main-content_text_header">Save <span class="text-white">big</span> with our car rental</h1>
+					<p class="car-rental_main-content_text_paragraph">Rent the car of your dreams, Unbeatable prices, unlimited milos, flaxible pick-up options and much more.</p>
+					<div class="car-rantal_main-btn">
+						<button class="car-rental_main-content_text_btn1">Book Ride 
+							<i class="fa fa-check-circle"></i></button>
+						<button class="car-rental_main-content_text_btn2">Learn More <i class="fa fa-chevron-right"></i></button>
+					</div>
+				</aside>
+				<aside class="car-rental_main-content-img ">
+					<img src="/images/jakob-rosen-47PfqSThiTk-unsplash (1)2.png" alt="car-rent-logo" class="car-rental_main-content-imgs size-30 hue-rotate-15 invert-10 saturate-200">
+				</aside>
+			</article>
+		</section>
+	</section>
+</div>
+
+<div  class="car-rental_tutorial-pages ">
+	<div class="car-rental_tutorial-info-pages">
+		<section id="about_page" class="car-rental_about-page">
+			 <p class="car-rental_about-paragraph">Plan you trip now</p>
+			 <h2 class="car-rental_about-heading">Quick and easy car rental</h2>
+			 <div class="car-rental_adout-card-row">
+				<div class="car-rental_card-col 1">
+					<div class="car-rental_card-icon"><img src="/images/car-rantal_card-icon1.png" 	alt="car-rantal_card-icon1"></div>
+					<h3 class="car-rental_card-sub_heading">Select car</h3>
+					<p class="car-rental_card-paragraph">We ofters a big range of vehicles for all your driving needs.We have the perfect car to moot your moods</p>	
+				</div>
+				<div class="car-rental_card-col 2">
+					<div class="car-rental_card-icon"><img src="/images/car-rantal_card-icon2.png" alt=""></div>
+					<h3 class="car-rental_card-sub_heading">Contact Operator</h3>
+					<p class="car-rental_card-paragraph">Our knowledgeable and friendly operators are always ready to help with any quections or concerms.</p>
+				</div>
+				<div class="car-rental_card-col 3">
+					<div class="car-rental_card-icon"><img src="/images//car-rantal_card-icon3.png" alt=""></div>
+					<h3 class="car-rental_card-sub_heading">Let's Drive</h3>
+					<p class="car-rental_card-paragraph">Whether you're hitting the open road we've got you covered with our wide range of cars</p>	
+				</div>
+			 </div>
+	
+	
+		</section>
+
+		<section id="Vehicles-Modols_page" class="car-rental_Vehicles-Modols-page">
+			 <div class="car-rantal_Vehicles-Modols-subheading">
+				 <h2>Save big with our cheap car rental!</h2>
+				 <p>Top Airports. Local Suppliers. <span class="text-red-800 font-semibold ">24/7 </span>Support.</p>
+			 </div>
+			  <div class="car-rantal_Vehicles-Modols-img_contaier">
+					<img  src="/images/car-rantal_Vehicles-Modols-img_.png" 		 	class= car-rantal_Vehicles-Modols-img  alt="car-rantal_Vehicles-Modols-img">
+					</div>
+			     <div class="car-rantal_Vehicles-Modols-row">
+						<div class="car-rantal_Vehicles-Modols-col1">
+							<h5>Why Choose Us</h5>
+							<h2>Best valued deals you will ever find</h2>
+							<p>Discover the best deals you'll ever find with our unbeatable offers. We're dedicated to providing you with the best value for your money, so you can enjoy top-quality services and products without breaking the bank. Our deals are designed to give you the ultimate renting experience, so don't miss out on your chance to save big</p>
+							<button type="button">Find Details <i class="fa fa-chevron-right"></i></button>
+						</div>
+						<div class="car-rantal_Vehicles-Modols-col2">
+							<div class="car-rantal_Vehicles-Modols-cols 1">
+						  	<div class="car-rantal_Vehicles-Modols-diving_img">
+									<img src="/images/car-rantal_card-icon3.png" class="size-20" alt="">
+								</div>
+							  <div class="car-rantal_Vehicles-Modols-cols_info">
+									<h3>Cross Country Drive</h3>
+									<p>Tove your driving experience to the nest level with cur top-notch vehicles for your cross-country adventures</p>
+							 </div>
+						</div>
+							<div class="car-rantal_Vehicles-Modols-cols 2 coll5">
+								<div class="car-rantal_Vehicles-Modols-diving_img">
+									<img src="/images/car-rantal-Vehicles-Modols-col-2_img.png" class=" size-16" alt="">
+								</div>
+								<div class="car-rantal_Vehicles-Modols-cols_info">
+									<h3>All Inclusive Pricing</h3>
+									<p>Tove your driving experience to the nest level with cur top-notch vehicles for your cross-country adventures</p>
+								</div>
+							</div>
+							<div class="car-rantal_Vehicles-Modols-cols 3">
+								<div class="car-rantal_Vehicles-Modols-diving_img">
+									<img src="/images/car-rantal_card-icon3.png" class="size-20"  alt="">
+								</div>
+								<div class="car-rantal_Vehicles-Modols-cols_info">
+									<h3>No Hidden Charges</h3>
+									<p>Tove your driving experience to the nest level with cur top-notch vehicles for your cross-country adventures</p>
+								</div>
+							</div>
+						</div>
+					</div>
+			</section>
+
+		<section id="tastimonials_page" class="car-rantal_tastimonials-page">
+					<div class="car-rantal_tastimonials-subheading">
+						<h5>Reviewed by People</h5>
+						<h2>Client's Testimonials</h2>
+						<p>Discover the positive impact we've mode on the our clients by reading through the testimonials. Our clients have experienced our service and results, and they're eager share their positive experiences with you</p>
+					</div>
+					<div class="car-rantal_tastimonials_row">
+							<div class= "car-rantal_tastimonials_col shadow-2xl">
+								<p>
+									"We rented a car from this website and had an amazing experience! The booking was easy and the rental rates were very affordable."
+								</p>
+								<div class="car-rantal_tastimonials_col_profile">
+									<div class="car-rantal_tastimonials_col_profile-pic-info">
+										<img src="/images/car-rantal_tastimonials_col_profile-pic 1.webp" class="size-12 bg-center bg-cover  rounded-3xl " alt="">
+										<div class="car-rantal_tastimonials_col_profile-names">
+											<h5>Perry Hotter</h5>
+											<p>Bolgrade</p>
+										</div>
+									</div>
+									<div class="car-rantal_tastimonials_col_profile-icon">
+										<img src="/images/car-rantal_tastimonials_col_profile-icon.png" class="size-18" alt="car-rantal_tastimonials_col_profile-icon">
+									</div>
+								</div>
+							</div>
+							<div class="car-rantal_tastimonials_col shadow-2xl">
+								<p">
+									We rented a car from this website and had an amazing experience! The booking was easy and the rental rates were very affordable."
+								</p>
+								<div class="car-rantal_tastimonials_col_profile">
+									<div class="car-rantal_tastimonials_col_profile-pic-info">
+										<img src="/images/car-rantal_tastimonials_col_profile-pic 2.webp" class="size-12 bg-center bg-cover  rounded-3xl " alt="">
+										<div class="car-rantal_tastimonials_col_profile-names">
+											<h5>Ron Rizzly</h5>
+											<p>Novi Sad</p>
+										</div>
+									</div>
+									<div class="car-rantal_tastimonials_col_profile-icon">
+										<img src="/images/car-rantal_tastimonials_col_profile-icon.png" class="size-18" alt="car-rantal_tastimonials_col_profile-icon">
+									</div>
+								</div>
+							</div>
+					</div>
+			</section>
+
+			<section id="our-team_page" class="car-rantal_footer-paage">
+				<div class="car-rantal_footer-info_page row">
+					<div class="car-rantal_footer-info_page-col 1">
+						<h2>Download our app to get most out of it</h2>
+						<p>Theown shy denote ten ladies though ask sow. Or by to the going Think order avent music incommode so intention defective ot cortvinced Led income months itself and houses you</p>
+						<div class="car-rantal_footer-info_page-col-btn">
+							<div class="car-rantal_footer--btn">
+								<img src="/images/car-rantal_footer-info_page-col-btn-play_store.png" class="size-6" alt="car-rantal_footer-info_page-col-btn-play_store">
+								 <div class="car-rantal_footer-info_page-col-btn-text">
+									 <p>GET IT ON</p>
+									 <h3>Google Play</h3>
+								 </div>
+							</div>
+							
+							<div class="car-rantal_footer--btn">
+								<img src="/images/car-rantal_footer-info_page-col-btn-apple.png" class="size-8" alt="car-rantal_footer-info_page-col-btn-apple">
+								 <div class="car-rantal_footer-info_page-col-btn-text">
+									 <p>Download on the</p>
+									 <h3>App Store</h3>
+								 </div>
+							</div>
+						</div>
+					</div>
+
+					<div class="car-rantal_footer-info_page-col2">
+						<img src="/images/car-rantal_footer-info_page-img_container.png" class="w-100"  alt="">
+					</div>
+				</div>
+			</section>
+			<div class="car-rantal_copyright w-full h-[100%] bg-black text-white flex items-center justify-center text-center mb-0 align-middle">
+				<p class="w-3/4 text-[12px] text-gray-400">
+					&copy; Copyright 2025 by Refsnes Data. All Rights Reserved. <span >Umeh Joseph</span> is Powered by .CSS.</p>
+			</div>
+	</div>
+</div>
+
+
+
+
+
+
+
+
+
+<script src="/script.js"></script>
+
+<!-- <script>
+
+	// function myFunction(x) {
+	// 	x.classList.toggle("change");
+	// }
+</script> -->
+</body>
+</html> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

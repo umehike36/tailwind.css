@@ -1,0 +1,973 @@
+/* #animate {
+	background-color: red;
+	position: relative;
+	animation: mymove 5s infinite;
+  
+}
+
+@keyframes mymove {
+	0%, 100% {
+		left: 100px;
+		width: 100px;
+		height: 100px;
+		background-color: red;
+	}50% {
+		left: -100px;
+		width: 50px;
+		height: 100px;
+		background-color: blue;
+	}70% {
+		left: 50px;
+		width: 100px;
+		background-color: green;
+	}30% {
+		transform: rotate(360deg);
+	}
+}
+
+
+.change .bar1 {
+  transform: translate(0, 11px) rotate(-45deg);
+}
+
+.change .bar2 {opacity: 0;}
+
+.change .bar3 {
+  transform: translate(0, -11px) rotate(45deg);
+	color: aliceblue;
+} */
+
+
+* {
+	margin: 0;
+	padding: 0;
+	font-family: Arial, sans-serif;
+	box-sizing: border-box;
+}
+
+
+:root {
+	--orange-color: #ff5e00;
+	--background-color: #fff;
+	--border-radius: 5px;
+	--box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+	--transition-duration: 0.3s;
+	--font-size: 20px;
+	--font-family: Arial, sans-serif;
+	--white-color: #fff;
+	--font-weight: 400;
+	--font-weight-bold: 700;
+  --color-black: #000;
+}
+ 
+p {
+	font-family: 13px;
+	font-weight: 500;
+}
+
+h2 {
+	font-size: 25px;
+	font-weight: 700;
+  padding: 8px 0;
+	line-height: 1.2;
+}
+
+h5 {
+	font-size: 13px;
+	font-weight: 700;
+}
+
+
+button:hover {
+	transform: scale(95%);
+	transition: all .3s ease-in-out;
+}
+/* Global Styles */
+
+
+.car-rentel_container {
+	width: 100%;
+	height: 100vh;
+  background-image: linear-gradient(to bottom , #decdc3, #ff5100);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	margin: 0 auto;
+}
+
+.car-rental_section {
+	width: 100%;
+	max-width: 1200px;
+	height: 100%;
+	margin: 0 auto;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.car-rental_header {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	height: 100px;
+	padding: 0 20px;
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 99;
+}
+
+.car-rental_nav {
+	padding: 10px 20px;
+	visibility: visible;
+}
+
+.car-rental_navbar {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+}
+
+.car-rental_navbar_list {
+	list-style: none;
+	padding: 5px;
+	position: relative;
+}
+
+.car-rantal_navbar_list_item {
+	padding: 8px 16px; 
+	font-weight: var(--font-weight-bold);
+	font-size: 16px;
+}
+
+
+.car-rantal_navbar_list_item::before {
+	content: "";
+	display: block;
+	height: 5px;
+	position: absolute;
+	left: 15%;
+	bottom: 0;
+	background-color: var(--orange-color);
+	text-align: center;
+	width: 0;
+	transition: all .5s ease-in-out;
+}
+
+.car-rantal_navbar_list_item:hover::before {
+	width: 60%;
+}
+
+.car-rantal_navbar_list_item:hover {
+	color: var(--orange-color);
+}
+
+.car-rental_menu-icon {
+	cursor: pointer;
+}
+
+.car-rantal_times-icon {
+  cursor: pointer;
+}
+
+
+.car-rental_btn {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+  gap: 10px;
+}
+
+.car-rental_sign-in {
+	color: var(--white-color);
+	padding: 10px 15px;
+	font-size: 17px;
+	font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+	font-weight: 500;
+	font-stretch: extra-expanded;
+	cursor: pointer;
+	background-image: linear-gradient(to left , #d23af4, #ff0000);
+  -webkit-text-fill-color: transparent;
+	-webkit-background-clip: text;
+	text-shadow: var(--white-color) 0px 0px 10px;
+	transition: all var(--transition-duration) ease-in-out;
+	-webkit-text-stroke-color: var(--text-color);
+	-webkit-text-stroke-width: 1px;
+	-webkit-text-stroke-color: var(--orange-color);
+}
+
+
+.car-rental_sign-up {
+	padding: 10px 20px;
+	background-color: var(--orange-color);
+	border: 2px solid var(--white-color);
+	cursor: pointer;
+	transition: all var(--transition-duration) ease-in-out;
+	border-radius: var(--border-radius);
+	color: var(--white-color);
+}
+
+.car-rental_sign-up:hover {
+	transform: scale(95%);
+}
+
+.car-rental_menu_icons {
+	display: none;
+}
+
+/* Main Content */
+
+.car-rantal_main-container                    {
+	width: 100%;
+	height: 80%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.car-rental_main-content {
+	width: 100%;
+	display: grid;
+	grid-template-columns: 480px 1fr;
+	padding: 0 30px;
+	flex-wrap: wrap;
+	align-items: center;
+}
+
+.car-rental_main-content_text {
+	width: 90%;
+	max-width: 600px;
+	padding: 20px 0;
+	margin: 0 auto;
+}
+
+.car-rantal_main-content_text {
+	font-size: 13px;
+	font-weight: 600;
+  padding-bottom: 10px;
+}
+
+.car-rental_main-content_text_header {
+	width: 350px;
+	font-size: 40px;
+	font-weight: 700;
+  padding-bottom: 20px;
+	line-height: 3rem
+	;
+}
+
+span {
+	text-shadow: var(--white-color) 0px 0px 10px;
+	-webkit-text-fill-color: transparent;
+	background-image: linear-gradient(to left , #d23af4, #ff0000);
+	-webkit-background-clip: text;
+}
+
+
+
+.car-rental_main-content_text_paragraph  {
+	width: 350px;
+	font-size: 13px;
+	font-weight: 500;
+	color: white;
+	padding-bottom: 20px;
+}
+
+.car-rantal_main-btn {
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 10px;
+}
+
+.car-rental_main-content_text_btn1 {
+	padding: 15px 20px;
+	font-size: 14px;
+	font-weight: 600;
+	background-color: var(--orange-color);
+	color: #fff;
+	margin-right: 10px;
+	display: flex;
+	align-items: center;
+	justify-content: space-around;
+	gap: 10px;
+	text-align: center;
+	box-shadow: 0 5px 8px  rgba(153, 63, 25, 0.963);
+  cursor: pointer;
+}
+
+.car-rental_main-content_text_btn2 {
+	padding: 15px 20px;
+	font-size: 14px;
+	font-weight: 600;
+	background-color: var(--color-black);
+	color: #fff;
+	margin-right: 10px;
+	display: flex;
+	align-items: center;
+	justify-content: space-around;
+	gap: 10px;
+	text-align: center;
+	box-shadow: 0 3px 8px  rgba(233, 223, 219, 0.6);
+	cursor: pointer;
+}
+
+i {
+	padding-top: 3px;
+}
+
+.car-rental_main-content-img {
+	width: 80%;
+	padding: 20px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+
+.car-rental_main-content-imgs {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: flex;
+	align-items:center;
+	justify-content: center;
+	transform: scale(1.5);
+	transition: all var(--transition-duration) ease-in-out;
+	padding-top: 20px;
+}
+
+/* tutorial-pages */
+
+.car-rental_about-page{
+	width: 100%;
+	height: 100%;
+	min-height: 500px;
+	background-color: #fefefe;
+}
+
+.car-rental_tutorial-info-pages {
+	width: 100%;
+	/* max-width: 1200px; */
+	height: 100%;
+  
+}
+
+.car-rental_about-page {
+	 max-width: 1200px;
+   padding-top: 70px;
+	 margin: 0 auto;
+}
+
+.car-rental_about-paragraph {
+	font-weight: 600;
+	text-align: center;
+	margin: 10px 0;
+}
+
+.car-rental_about-heading {
+	font-size: 30px;
+	font-weight: 700;
+	text-align: center;
+	margin-bottom: 40px;
+}
+
+.car-rental_adout-card-row {
+	width: 100%;
+	max-width: 1200px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 40px;
+}
+
+.car-rental_card-col  {
+  width: 100%;
+	max-width: 300px;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+}
+
+
+.car-rental_card-icon {
+	width: 100px;
+	height: 100px;
+	vertical-align: middle;
+}
+
+.car-rental_card-sub_heading{
+	font-size: 20px;
+	font-weight: 700;
+	padding: 10px;
+	text-align: center;
+}
+
+.car-rental_card-paragraph {
+	width: 250px;
+	font-size: 14px;
+	font-weight: 500;
+  margin-bottom: 10px;
+	text-align: center;
+}
+
+
+/*Vehicles-Modols-page */
+
+.car-rental_Vehicles-Modols-page {
+	width: 100%;
+	height: 100%;
+}
+
+.car-rantal_Vehicles-Modols-subheading {
+	width: 100%;
+	height: 120px;
+	text-align: center;
+	background-color: #1e1b1be7;
+  color: #fefefe;
+  margin: 20px 0;
+  display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+}
+
+.car-rantal_Vehicles-Modols-subheading h2 {
+	font-size: 25px;
+	font-weight: 700;
+}
+
+
+
+.car-rantal_Vehicles-Modols-img_contaier {
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+
+.car-rantal_Vehicles-Modols-img {
+	width: 100%;
+	max-width: 700px;
+	height: 100%;
+}
+
+.car-rantal_Vehicles-Modols-row {
+	width: 100%;
+	max-width: 1000px;
+	height: 100%;
+  margin: 0 auto;
+	/* display: grid;
+	grid-template-columns: auto auto ;
+	padding: 20px; */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+	vertical-align: baseline;
+}
+
+
+.car-rantal_Vehicles-Modols-col1 {
+	width: 100%;
+	padding: 20px;
+}
+
+.car-rantal_Vehicles-Modols-col1 h2 {
+	width: 280px;
+	font-size: 25px;
+	font-weight: 700;
+  padding: 8px 0;
+	line-height: 1.2;
+}
+
+.car-rantal_Vehicles-Modols-col1 p {
+	width: 350px;
+	font-size: 13px;
+	font-weight: 500;
+	padding-bottom: 15px;
+}
+
+.car-rantal_Vehicles-Modols-col1 button {
+  font-size: 13px;
+	font-weight: 600;
+	color: aliceblue;
+	background-color: #ff5e00;
+	padding: 10px;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+
+.car-rantal_Vehicles-Modols-col2 {
+	width: 100%;
+	padding: 20px;
+}
+
+.car-rantal_Vehicles-Modols-cols {
+	display: flex;
+	align-items: center;
+	justify-content: baseline;
+}
+
+.coll5 {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+.car-rantal_Vehicles-Modols-cols_info {
+  padding: 5px
+}
+
+.car-rantal_Vehicles-Modols-cols_info h3 {
+ font-size: 16px;
+ font-weight: 700;
+ padding: 5px 0; 
+}
+
+.car-rantal_Vehicles-Modols-cols_info p {
+	width: 300px;
+	font-size: 13px;
+	font-weight: 500;
+}
+
+/* tastimonials-page */
+
+
+.car-rantal_tastimonials-page  {
+	width: 100%;
+	height: 100%;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 20px;
+	border-top: 5px solid var(--orange-color);
+}
+
+
+.car-rantal_tastimonials-subheading {
+	display: flex;
+	align-items: center;
+  justify-content: center;
+	flex-direction: column;
+	padding: 20px;
+	text-align: center;
+}
+
+.car-rantal_tastimonials-subheading p {
+  width: 450px;
+	font-size: 13px;
+}
+
+
+.car-rantal_tastimonials_row  {
+	width: 100%;
+	height: 100%;
+  display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 20px;
+	flex-wrap: wrap;
+	padding: 20px;
+	margin: 30px 0;
+}
+
+.car-rantal_tastimonials_col {
+	width: 100%;
+	max-width: 400px;
+	height: 220px;
+	padding: 30px;
+	margin-top: 50px;
+}
+
+.car-rantal_tastimonials_col p {
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.car-rantal_tastimonials_col_profile {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding-top: 20px;
+}
+
+.car-rantal_tastimonials_col_profile-pic-info {
+	display: flex;
+	align-items: center;
+	justify-content: first baseline;
+	gap: 10px;
+}
+
+.car-rantal_tastimonials_col_profile-names h5 {
+  font-size: 13px;
+	font-weight: 700;
+}
+
+.car-rantal_tastimonials_col_profile-names p {
+	font-size: 12px;
+  font-weight: 400;
+}
+
+
+/* footer_page */
+
+
+
+.car-rantal_footer-paage {
+	width: 100%;
+	height: 100%;
+	padding: 20px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: #f8f8f8;
+}
+
+.car-rantal_footer-info_page {
+	width: 100%;
+	max-width: 1000px;
+	height: 250px;
+  display: grid;
+	grid-template-columns: repeat(2,1fr);
+	gap: 50px;
+	margin: 0 auto;
+	padding: 20px;
+}
+
+
+.car-rantal_footer-info_page-col  {
+	width: 100%;
+	max-width: 430px;
+	height: 100%;
+	padding: 10px;
+	align-items: center;
+}
+
+.car-rantal_footer-info_page-col  h2{
+  width: 330px;
+	font-size: 25px;
+	font-weight: 800
+}
+
+.car-rantal_footer-info_page-col  p {
+ width: 380px;
+ font-size: 13px;
+ padding-bottom: 10px;
+}
+
+.car-rantal_footer-info_page-col-btn {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 20px;
+}
+
+.car-rantal_footer--btn {
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 10px;
+	background-color: #141414;
+	color: #fefefe;
+	padding: 8px 20px;
+	border-radius: 8px;
+}
+
+.car-rantal_footer-info_page-col-btn-text  p{
+	width: 100%;
+	padding: 0;
+	font-size: 9px;
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.car-rantal_footer-info_page-col-btn-text h3 {
+	font-size: 13px;
+	font-weight: 500;
+}
+
+.car-rantal_footer-info_page-col2 {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	overflow: hidden;
+}
+
+
+.car-rantal_footer-info_page-col2 img {
+	width: 400px;
+}
+
+
+
+.car-rantal_copyright {
+	padding: 10px;
+}
+
+
+
+
+.car-rental_main-content-img  {
+	display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 964px) {
+	.car-rantal_Vehicles-Modols-row {
+		width: 100%;
+		max-width: 1200px;
+		height: 100%;
+		margin: 0 auto;
+		display: grid;
+		grid-template-columns: auto;
+		align-items: center;
+		justify-content: center;
+		gap: 20px;
+	}
+
+
+		
+.car-rental_main-content-img  {
+	display: none;
+}
+
+
+
+}
+
+
+
+
+
+@media screen and (max-width: 800px) {
+	/* .car-rantal_footer-info_page {
+		width: 100%;
+		max-width: 1000px;
+		height: 100%;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		margin: 0 auto;
+		text-align: center;
+		display: none;
+	} */
+
+	.car-rantal_footer-info_page {
+		width: 100%;
+		height: 100%;
+	  display: flex;
+		align-items: center;
+		justify-content: center;
+		padding: 0;
+	}
+
+	.car-rantal_footer-info_page-col  {
+		width: 100%;
+		height: 100%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		flex-direction: column;
+		text-align: center;
+	}
+
+	.car-rantal_footer-info_page-col-btn {
+		width: 100%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+
+
+	.car-rantal_footer-info_page-col2 {
+	  display: none;
+	}
+
+	
+}
+
+
+
+@media screen and (max-width: 640px) {
+	.car-rental_adout-card-row {
+    display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+}
+
+@media screen and (max-width: 500px) {
+	.car-rental_nav {
+		width: 100%;
+	  min-height: 635px;
+		padding: 10px 20px;
+		background-color: #141414;
+		position: absolute;
+		top: 100px;
+		left: 0;
+		z-index: 99;
+		visibility: hidden;
+	}
+
+	.car-rental_navbar {
+		flex-direction: column;
+		gap: 20px;
+		align-items: center;
+		justify-content: center;
+		width: 100%;
+		display: flex;
+		padding: 20px 0;
+	}
+
+	.car-rental_menu_icons {
+		display: block;
+	}
+
+
+	.car-rental_navbar_list {
+		padding: 8px 16px; 
+		font-weight: var(--font-weight-bold);
+		font-size: var(--font-size);
+		display: block;
+	}
+
+	.car-rantal_navbar_list_item {
+		padding: 8px 16px; 
+		font-weight: var(--font-weight-bold);
+		font-size: var(--font-size);
+		display: block;
+		color: var(--white-color);
+		transition: all var(--transition-duration) ease-in-out;
+		text-align: center;
+	}
+
+	.car-rantal_navbar_list_item:hover {
+		color: var(--orange-color);
+	}
+
+	.car-rantal_navbar_list_item:hover::before {
+		width: 0;
+	}
+	
+	.car-rental_btn_navbar {
+		width: 100%;
+		position: absolute;
+		color: var(--white-color);
+		bottom: 0;
+		left: 10p;
+		margin: 40px;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding: 10px 20px;
+}
+
+ .car-rental_sign-in_navbbar {
+  	padding: 10px 60px;
+	  background-color: var(--orange-color);
+		border: 2px solid var(--white-color);
+		cursor: pointer;
+		transition: all var(--transition-duration) ease-in-out;
+		border-radius: var(--border-radius);
+}
+
+	.car-rental_sign-in_navbbar:hover {
+		transform: scale(95%);
+	}
+
+	.car-rental_sign-up_navbar {
+		padding: 10px 60px;
+		border: 2px solid var(--white-color);
+		cursor: pointer;
+		transition: all var(--transition-duration) ease-in-out;
+		border-radius: var(--border-radius);
+	}
+
+	.car-rental_sign-up_navbar:hover {
+		transform: scale(95%);
+	}
+	
+	.car-rental_btn {
+		display: none;
+	}
+
+
+	.show{
+		opacity: 1;
+		visibility: visible;
+		transform: translateY(4px);
+		pointer-events: all;
+		animation: transform .5s ease 0s, opacity .5s ease 0s, visibility .3s;
+	}
+	
+	@keyframes transform {
+		0% {
+			transform: translateY(-30px);
+			opacity: 0;
+		}100% {
+			transform: translateY(4px);
+			opacity: 1;
+		}
+	}
+	
+	
+	.hide{
+		opacity: 0;
+		overflow-y: hidden;
+		transform: translateY(-1000%);
+		z-index: -99;
+		pointer-events: all;
+		animation: close .5s ease 0s, opacity .5s ease 0s, visibility .3s;
+	}
+	
+	
+	@keyframes close {
+		0% {
+			transform: translateY(0);
+			opacity: 0.5;
+		}100% {
+			transform: translateY(-100%);
+			opacity: 0;
+		}
+	}
+
+	.car-rental_main-content-img{
+		display: none;
+	}
+
+	.car-rantal_Vehicles-Modols-img_contaier {
+		width: 100%;
+		height: 100%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		flex-wrap: wrap;
+		display: none;
+	}
+
+
+}
